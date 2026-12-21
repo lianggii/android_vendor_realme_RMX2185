@@ -7179,6 +7179,8 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
 	name: "libwifi-hal",
 	owner: "realme",
+	header_libs: ["wifi_legacy_headers"],
+	export_header_lib_headers: ["wifi_legacy_headers"],
 	strip: {
 		none: true,
 	},

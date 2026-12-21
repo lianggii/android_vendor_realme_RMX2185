@@ -906,7 +906,23 @@ PRODUCT_COPY_FILES += \
     vendor/realme/RMX2185/proprietary/vendor/firmware/wifi_20378.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_20378.cfg \
     vendor/realme/RMX2185/proprietary/vendor/firmware/wifi_20379.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_20379.cfg \
     vendor/realme/RMX2185/proprietary/vendor/firmware/wifi_20701.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_20701.cfg \
-    vendor/realme/RMX2185/proprietary/vendor/firmware/wifi_132769.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_132769.cfg
+    vendor/realme/RMX2185/proprietary/vendor/firmware/wifi_132769.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_132769.cfg \
+vendor/realme/RMX2185/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/bt_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/bt_drv.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/fmradio_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/fmradio_drv.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/fpsgo.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/fpsgo.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/gps_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/gps_drv.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/kheaders.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/kheaders.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/met.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/met.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/modules.alias:$(TARGET_COPY_OUT_VENDOR)/lib/modules/modules.alias \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/modules.dep:$(TARGET_COPY_OUT_VENDOR)/lib/modules/modules.dep \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/modules.load:$(TARGET_COPY_OUT_VENDOR)/lib/modules/modules.load \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/modules.softdep:$(TARGET_COPY_OUT_VENDOR)/lib/modules/modules.softdep \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/mt6357-accdet.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/mt6357-accdet.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/trace_mmstat.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/trace_mmstat.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/wlan_drv_gen4m.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wlan_drv_gen4m.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/wmt_chrdev_wifi.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wmt_chrdev_wifi.ko \
+vendor/realme/RMX2185/proprietary/vendor/lib/modules/wmt_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wmt_drv.ko \
 
 
 
@@ -1426,21 +1442,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
     libwvdrmengine \
     libmtkcam_streaminfo_plugin-p1stt \
-    rmx2185_bt_drv_ko \
-    rmx2185_fmradio_drv_ko \
-    rmx2185_fpsgo_ko \
-    rmx2185_gps_drv_ko \
-    rmx2185_kheaders_ko \
-    rmx2185_met_ko \
-    rmx2185_modules_alias \
-    rmx2185_modules_dep \
-    rmx2185_modules_load \
-    rmx2185_modules_softdep \
-    rmx2185_mt6357_accdet_ko \
-    rmx2185_trace_mmstat_ko \
-    rmx2185_wlan_drv_gen4m_ko \
-    rmx2185_wmt_chrdev_wifi_ko \
-    rmx2185_wmt_drv_ko
 
 PRODUCT_PACKAGES += \
     libRbsFlow \
@@ -1466,4 +1467,3 @@ PRODUCT_PACKAGES += \
     fingerprint.goodix_G6.default \
     fingerprint.silead.default \
     fpsensor_fingerprint.default \
-    rmx2185_egl_cfg

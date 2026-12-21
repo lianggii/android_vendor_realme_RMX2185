@@ -1449,7 +1449,7 @@ PRODUCT_PACKAGES += \
     libsl_fp_impl \
     sensors.virtual \
     vendor.oplus.hardware.appradio@1.0 \
-    vendor.oplus.hardware.biometrics.fingerprint@2.1 \
+    vendor.oplus.hardware.biometrics.fingerprint@2.1.vendor \
     vendor.oplus.hardware.biometrics.fingerprintservice@1.0 \
     vendor.oplus.hardware.commondcs@1.0 \
     vendor.oplus.hardware.orms@1.0 \

@@ -939,8 +939,8 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.displaypanelfeature@1.0
 
 PRODUCT_PACKAGES += \
-    android.hardware.common-V2-ndk_platform \
-    android.hardware.graphics.common-V2-ndk_platform \
+    android.hardware.common-V2-ndk_platform.vendor \
+    android.hardware.graphics.common-V2-ndk_platform.vendor \
     arm.graphics-V1-ndk_platform \
     lbs_hidl_service-impl \
     lib3a.ae.core \

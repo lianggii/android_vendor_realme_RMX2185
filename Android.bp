@@ -387,7 +387,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "android.hardware.common-V2-ndk_platform",
+	name: "android.hardware.common-V2-ndk_platform.vendor",
+	stem: "android.hardware.common-V2-ndk_platform",
 	owner: "realme",
 	strip: {
 		none: true,
@@ -404,7 +405,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "android.hardware.graphics.common-V2-ndk_platform",
+	name: "android.hardware.graphics.common-V2-ndk_platform.vendor",
+	stem: "android.hardware.graphics.common-V2-ndk_platform",
 	owner: "realme",
 	strip: {
 		none: true,

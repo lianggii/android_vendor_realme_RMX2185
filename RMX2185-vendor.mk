@@ -955,8 +955,6 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.displaypanelfeature@1.0
 
 PRODUCT_PACKAGES += \
-    android.hardware.common-V2-ndk_platform.vendor \
-    android.hardware.graphics.common-V2-ndk_platform.vendor \
     arm.graphics-V1-ndk_platform \
     lbs_hidl_service-impl \
     lib3a.ae.core \
@@ -1165,7 +1163,6 @@ PRODUCT_PACKAGES += \
     liblpcnr \
     liblvimfs \
     liblvimfs_wrapper \
-    libmedia_helper-v30 \
     libmegface_rt_bokeh \
     libmemsic \
     libmfllcore \
@@ -1299,10 +1296,6 @@ PRODUCT_PACKAGES += \
     libthha \
     libtinyxml \
     libudf \
-    libui-v32 \
-    libunwindstack-v30 \
-    libutils-v30 \
-    libutils-v32 \
     libutinterface_custom_md \
     libutinterface_md \
     libvc1dec_sa.ca7 \

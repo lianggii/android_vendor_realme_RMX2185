@@ -7181,6 +7181,7 @@ cc_prebuilt_library_shared {
 	owner: "realme",
 	header_libs: ["wifi_legacy_headers"],
 	export_header_lib_headers: ["wifi_legacy_headers"],
+	export_include_dirs: ["../../../frameworks/opt/net/wifi/libwifi_hal/include"],
 	strip: {
 		none: true,
 	},

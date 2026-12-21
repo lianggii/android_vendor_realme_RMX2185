@@ -1311,7 +1311,6 @@ PRODUCT_PACKAGES += \
     libvpud_vcodec \
     libvt_custom \
     libwapi \
-    libwifi-hal \
     libwifitest \
     libwo \
     libwpa_client \

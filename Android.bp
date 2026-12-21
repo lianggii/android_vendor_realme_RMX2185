@@ -7177,26 +7177,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libwifi-hal",
-	owner: "realme",
-	header_libs: ["wifi_legacy_headers"],
-	export_header_lib_headers: ["wifi_legacy_headers"],
-	export_include_dirs: ["../../../frameworks/opt/net/wifi/libwifi_hal/include"],
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libwifi-hal.so"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libwifitest",
 	owner: "realme",
 	strip: {
